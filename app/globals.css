@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  direction: rtl;
+}
+/* پنهان کردن نوار اسکرول برای المنت‌هایی که اسکرول افقی دارند */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
